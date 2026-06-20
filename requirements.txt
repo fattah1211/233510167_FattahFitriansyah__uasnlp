@@ -1,0 +1,25 @@
+# LangChain Core
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# LangChain Ollama Integration
+langchain-ollama>=0.2.0
+
+# LangGraph - Workflow/Graph
+langgraph>=0.2.0
+
+# LangSmith - Tracing & Monitoring
+langsmith>=0.1.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Fuzzy String Matching
+rapidfuzz>=3.0.0
+
+# Environment Variable Management
+python-dotenv>=1.0.0
+
+# Pretty Output
+rich>=13.0.0
