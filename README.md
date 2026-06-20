@@ -109,9 +109,13 @@ Screenshoot : ![Hasil Rekomendasi](gambar/rekomendasi.png)
 # Konfigurasi
 ## File .env
 OLLAMA_BASE_URL=http://localhost:11434
+
 OLLAMA_MODEL=phi3:latest
+
 LANGCHAIN_API_KEY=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 (API KEY masing-masing)
+
 LANGCHAIN_TRACING_V2=true
+
 LANGCHAIN_PROJECT="rekomendasi-film"
 
 # Cara Menjalankan Program
